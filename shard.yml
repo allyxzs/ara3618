@@ -1,0 +1,10 @@
+name: ara3618
+version: 0.1.0
+authors:
+  - allyxzs
+description: "City Maps & Streets Elevation & Effort Estimator — estimates effort for city walks with a Naismith-style model: time, climb per km, effort score and energy (ARA 3618, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3618:
+    main: src/main.cr
