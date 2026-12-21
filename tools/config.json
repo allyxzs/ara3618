@@ -1,0 +1,33 @@
+{
+ "n": 3618,
+ "name": "City Maps & Streets Elevation & Effort Estimator",
+ "function": "estimates effort for city walks with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#38bdf8",
+ "layout": "split",
+ "port": 36180,
+ "defaults": [
+  8.0,
+  60.0,
+  48,
+  8.0
+ ],
+ "result": [
+  1.73,
+  7.5,
+  13.4,
+  617.4
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 34 H106 M14 66 H106 M38 14 V106 M74 14 V106\" stroke=\"#38bdf8\" stroke-width=\"7\"/><circle cx=\"38\" cy=\"66\" r=\"9\" fill=\"#38bdf8\"/><circle cx=\"88\" cy=\"34\" r=\"7\" fill=\"#38bdf8\" opacity=\".7\"/></svg>"
+}
